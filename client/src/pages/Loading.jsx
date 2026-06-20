@@ -3,9 +3,11 @@ import { useAppContext } from '../context/AppContext';
 
 const Loading = () => {
   const {navigate} = useAppContext()
+  const{fetchUser} = useAppContext()
 
   useEffect(()=>{
     const timeOut = setTimeout(()=>{
+      fetchUser()
       navigate('/')
     },8000)
     return()=>clearTimeout(timeOut)

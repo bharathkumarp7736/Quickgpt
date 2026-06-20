@@ -5,7 +5,6 @@ import MarkDown from 'react-markdown'
 import Prism from 'prismjs'
 
 const Message = ({message}) => {
-
   useEffect(()=>{
     Prism.highlightAll()
   },[message.content])
